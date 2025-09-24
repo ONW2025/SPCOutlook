@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONW | Severe Weather Outlook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="map-header">
+        <img src="ONW_Logo.png" alt="Ohio News & Weather Logo" class="logo">
+        <h1>SPC Day 1 <span id="outlook-type">Categorical</span> Outlook for <span id="outlook-date"></span></h1>
+        <div id="legend"></div>
+    </header>
+
+    <div id="map"></div>
+
+    <div class="map-controls">
+        <button id="btn-cat" class="active">Categorical</button>
+        <button id="btn-torn">Tornado</button>
+        <button id="btn-wind">Wind</button>
+        <button id="btn-hail">Hail</button>
+        <button id="btn-export">Export Image</button>
+    </div>
+
+    <footer class="map-footer">
+        <div id="stats-container">
+            </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.pattern/dist/leaflet.pattern.js"></script>
+    <script src='https://unpkg.com/@turf/turf@6/turf.min.js'></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

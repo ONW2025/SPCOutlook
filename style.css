@@ -1,0 +1,195 @@
+/* General Body Styles */
+body {
+    font-family: 'Overpass', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Header Styles */
+.map-header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* This pushes the title left and legend right */
+    z-index: 1001;
+    box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    /* UPDATED: Increased logo size */
+    height: 55px; 
+    margin-right: 20px;
+}
+
+.map-header h1 {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+/* Map Container Styles */
+#map {
+    flex-grow: 1; /* Take remaining vertical space */
+    width: 100%;
+    background-color: #ddd;
+    z-index: 1;
+}
+
+/* Map Controls (Buttons) Styles */
+.map-controls {
+    position: absolute;
+    /* UPDATED: Moved from top: 90px and left: 10px to avoid overlapping zoom controls */
+    top: 90px;
+    left: 60px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+    padding: 5px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.4);
+    z-index: 1000;
+}
+
+.map-controls button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 2px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.map-controls button:hover {
+    background-color: #f4f4f4;
+}
+
+.map-controls button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Legend Styles */
+#legend {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.legend-title {
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-right: 15px;
+    text-align: center;
+    border: none; /* Remove border */
+    padding: 0;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-left: 10px; /* Space between items */
+    font-size: 0.8em;
+}
+
+.legend-color-box {
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+    border: 1px solid #777;
+}
+
+.legend-hatch {
+    background: repeating-linear-gradient(
+        45deg,
+        rgba(150,150,150,0.7),
+        rgba(150,150,150,0.7) 2px,
+        rgba(0,0,0,0) 2px,
+        rgba(0,0,0,0) 4px
+    );
+}
+
+
+.map-footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 12px 20px;
+    z-index: 1001;
+    box-shadow: 0 -4px 8px -2px rgba(0, 0, 0, 0.5);
+    display: none; /* Hidden by default */
+}
+
+#stats-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+    /* This adds a 25px gap between each item in the footer */
+    gap: 25px;
+}
+
+#stats-container h3 {
+    margin: 0;
+    padding-right: 25px;
+    border-right: 1px solid #555;
+    white-space: nowrap;
+}
+
+.stats-item {
+    display: flex;
+    align-items: center;
+    /* Margin is no longer needed as gap handles the spacing */
+}
+
+.stats-label {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.stats-value {
+    font-family: monospace;
+    font-size: 1.1em;
+}
+#btn-export {
+    background-color: #28a745; /* Green color */
+    color: white;
+    border-color: #28a745;
+    font-weight: bold;
+    margin-top: 5px; /* Add some space above it */
+}
+
+#btn-export:hover {
+    background-color: #218838;
+}
+.html2canvas-capture * {
+    /* --- NEW --- Force a web-safe font during capture to avoid rendering bugs. */
+    font-family: 'Overpass', Arial, sans-serif !important;
+
+    /* --- Keep these from before --- */
+    letter-spacing: normal !important;
+    word-spacing: normal !important;
+    white-space: normal !important;
+    text-rendering: geometricPrecision !important;
+}
+.city-label div {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    font-size: 13px;
+    /* This adds a white "outline" to the text, making it readable on any background */
+    text-shadow: 1px 1px 2px #fff, -1px -1px 2px #fff, 1px -1px 2px #fff, -1px 1px 2px #fff;
+}
+
+/* This removes the default background and border from Leaflet's divIcon */
+.leaflet-div-icon {
+    background: transparent;
+    border: none;
+}

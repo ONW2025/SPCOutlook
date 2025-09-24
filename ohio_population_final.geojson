@@ -1,0 +1,1163 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Adams",
+        "population": 27477
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.472,
+          38.845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Allen",
+        "population": 102206
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.102,
+          40.782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ashland",
+        "population": 52447
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.261,
+          40.842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ashtabula",
+        "population": 97574
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.761,
+          41.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Athens",
+        "population": 62431
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.012,
+          39.313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Auglaize",
+        "population": 46422
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.192,
+          40.547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belmont",
+        "population": 66497
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.011,
+          40.04
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brown",
+        "population": 43676
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.843,
+          38.868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Butler",
+        "population": 390357
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.545,
+          39.421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carroll",
+        "population": 26721
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.082,
+          40.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Champaign",
+        "population": 38714
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.743,
+          40.134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clark",
+        "population": 136001
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.784,
+          39.905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clermont",
+        "population": 208601
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.156,
+          39.076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clinton",
+        "population": 42018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.811,
+          39.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Columbiana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.771,
+          40.768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coshocton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.874,
+          40.311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crawford"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.932,
+          40.841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cuyahoga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.67,
+          41.433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Darke"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.62,
+          40.133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Defiance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.453,
+          41.319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Delaware"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.004,
+          40.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Erie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.684,
+          41.385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fairfield"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.597,
+          39.756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fayette"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.44,
+          39.585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Franklin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.004,
+          39.982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fulton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.12,
+          41.603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gallia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.285,
+          38.835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Geauga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.163,
+          41.498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.95,
+          39.697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guernsey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.49,
+          40.066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hamilton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.555,
+          39.199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hancock"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.63,
+          41.033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hardin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.649,
+          40.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Harrison"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.114,
+          40.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Henry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.053,
+          41.332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Highland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.561,
+          39.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hocking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.433,
+          39.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Holmes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.921,
+          40.573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Huron"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.593,
+          41.139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jackson"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.639,
+          39.049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jefferson"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.758,
+          40.395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knox"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.404,
+          40.404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.258,
+          41.733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lawrence"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.57,
+          38.583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Licking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44,
+          40.082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Logan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.77,
+          40.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lorain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.128,
+          41.365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lucas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.674,
+          41.602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madison"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4,
+          39.907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mahoning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.76,
+          40.999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.138,
+          40.595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Medina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.879,
+          41.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meigs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.01,
+          39.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mercer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.628,
+          40.548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Miami"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.21,
+          40.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Monroe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1,
+          39.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Montgomery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.24,
+          39.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morgan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.85,
+          39.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Morrow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.8,
+          40.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Muskingum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.98,
+          39.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noble"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.45,
+          39.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ottawa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05,
+          41.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paulding"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.58,
+          41.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Perry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.26,
+          39.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pickaway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83,
+          39.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pike"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.06,
+          39.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.18,
+          41.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Preble"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.65,
+          39.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Putnam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.13,
+          41.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Richland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.55,
+          40.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ross"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02,
+          39.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sandusky"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.09,
+          41.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Scioto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.95,
+          38.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Seneca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.13,
+          41.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shelby"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.18,
+          40.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.33,
+          40.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Summit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.52,
+          41.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trumbull"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.82,
+          41.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuscarawas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.44,
+          40.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Union"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.37,
+          40.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Van Wert"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.58,
+          40.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vinton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.48,
+          39.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Warren"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.18,
+          39.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Washington"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5,
+          39.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wayne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.87,
+          40.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Williams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.58,
+          41.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wood"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.65,
+          41.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wyandot"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3,
+          40.85
+        ]
+      }
+    }
+  ]
+}
